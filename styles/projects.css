@@ -1,0 +1,20 @@
+:root {
+    --tomato: #fb4d3dff;
+    --aquamarine: #17a398;
+    --seashell: #f7ebe8ff;
+    --graphite: #444140ff;
+    --shadow-grey: #1e1e24ff;
+}
+
+table, tr, td, th{
+    border-style: solid;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 0.4rem;
+}
+
+table {
+    background-color: var(--seashell);
+}
