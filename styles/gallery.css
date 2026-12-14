@@ -21,7 +21,7 @@ img, video {
 #main-gallery {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-start;
+    justify-content: center;
     max-width: 80vw;
     margin: 2vw;
 }
